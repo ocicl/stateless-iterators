@@ -4,7 +4,7 @@ Lua-like stateless iterators for Common Lisp
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/shamazmazum/stateless-iterators.git |
-| commit  | cef2637                                                    |
+| commit  | 093cfd3                                                    |
 | systems | stateless-iterators                                        |
 |---------+------------------------------------------------------------|
    
